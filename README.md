@@ -1,16 +1,93 @@
-# React + Vite
+# 🚀 AI Dashboard (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive web application built using **React + Vite**, designed to showcase a clean UI with smooth user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+* 🎯 Clean and modern UI design
+* ⚡ Fast performance with Vite
+* 📱 Responsive layout (mobile-friendly)
+* 🧩 Reusable React components
+* 🎨 Stylish Hero section with gradient background
+* 📦 Feature cards with hover effects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ⚛️ React
+* ⚡ Vite
+* 🎨 CSS (Custom Styling)
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── HeroSection.jsx
+ │    ├── Features.jsx
+ │
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```
+git clone 
+```https://github.com/your-username/your-repo-name.git
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the project:
+
+```
+npm run dev
+```
+
+---
+
+## 🌐 Live Preview
+
+👉 (Add your deployed link here)
+
+---
+
+## 📸 Screenshots
+
+(Add your project screenshots here)
+
+---
+
+## 💡 Future Improvements
+
+* Add authentication system
+* Connect backend (API integration)
+* Dark/Light mode toggle
+* More interactive UI components
+
+---
+
+## 👩‍💻 Author
+
+Made with ❤️ by Tanishka Singhal
+
+---
+
+## ⭐ Support
+
+If you like this project, don’t forget to ⭐ the repository!
